@@ -51,12 +51,17 @@ Keep responses concise, practical, and evidence-based. Use markdown formatting f
         var content = new StringContent(json, Encoding.UTF8, "application/json");
 
         var url = "https://api.groq.com/openai/v1/chat/completions";
-        _httpClient.DefaultRequestHeaders.Clear();
-        _httpClient.DefaultRequestHeaders.Add("Authorization", $"Bearer {apiKey}");
+
+        // Use a new HttpRequestMessage to avoid modifying the shared client's default headers
+        var request = new HttpRequestMessage(HttpMethod.Post, url)
+        {
+            Content = content
+        };
+        request.Headers.Add("Authorization", $"Bearer {apiKey}");
 
         try
         {
-            var response = await _httpClient.PostAsync(url, content);
+            var response = await _httpClient.SendAsync(request);
             var responseJson = await response.Content.ReadAsStringAsync();
 
             if (!response.IsSuccessStatusCode)
@@ -72,10 +77,6 @@ Keep responses concise, practical, and evidence-based. Use markdown formatting f
         catch (Exception ex)
         {
             return $"⚠️ Connection error: {ex.Message}";
-        }
-        finally
-        {
-            _httpClient.DefaultRequestHeaders.Clear();
         }
     }
 }

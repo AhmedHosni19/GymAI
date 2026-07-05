@@ -161,3 +161,5 @@
 /home/ahmed/VSCode/Gym/GymBackend/obj/Debug/net10.0/GymBackend.pdb
 /home/ahmed/VSCode/Gym/GymBackend/obj/Debug/net10.0/GymBackend.genruntimeconfig.cache
 /home/ahmed/VSCode/Gym/GymBackend/obj/Debug/net10.0/ref/GymBackend.dll
+/home/ahmed/VSCode/Gym/GymBackend/bin/Debug/net10.0/appsettings.example.json
+/home/ahmed/VSCode/Gym/GymBackend/obj/Debug/net10.0/GymBackend.sourcelink.json

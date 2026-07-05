@@ -51,9 +51,11 @@ builder.Services.AddAuthentication(options =>
     };
 });
 
-// AI Service
-builder.Services.AddHttpClient<AIService>();
-builder.Services.AddScoped<AIService>();
+// AI Service - AddHttpClient already registers AIService as a typed HttpClient
+builder.Services.AddHttpClient<AIService>(client =>
+{
+    client.Timeout = TimeSpan.FromSeconds(30);
+});
 
 // CORS
 builder.Services.AddCors(options =>

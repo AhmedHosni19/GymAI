@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GymBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d2958770681da05a7605db95f69c294c7bfe6b0")]
 [assembly: System.Reflection.AssemblyProductAttribute("GymBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GymBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
